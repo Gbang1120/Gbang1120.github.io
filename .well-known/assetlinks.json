@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ai.eqko.app",
+      "sha256_cert_fingerprints": [
+        "96:EB:AA:09:61:8E:EE:57:37:D0:77:2C:BA:D9:88:CB:BF:9A:03:6E:84:E3:1B:D2:C9:8E:16:01:DB:48:0A:6B"
+      ]
+    }
+  }
+]
